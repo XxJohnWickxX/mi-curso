@@ -14,4 +14,8 @@ const dividir = (a, b) => {
   return a / b;
 };
 
+function porcentaje(a, b) {
+  return (a / b) * 100;
+}
+
 console.log(porcentaje(20, 100));
