@@ -22,4 +22,8 @@ const raizCuadrada = (a) => {
   return Math.sqrt(a);
 };
 
+const potencia = (a, b) => {
+  return Math.pow(a, b);
+};
+
 console.log(porcentaje(20, 100));
